@@ -83,7 +83,7 @@ setInterval(() => {
     }
 }, 30_000) // check every 30 seconds
 
-let phoneNumber = "911234567890"
+let phoneNumber = "212630491883"
 let owner = JSON.parse(fs.readFileSync('./data/owner.json'))
 
 global.botname = "ATLAS BOT"
