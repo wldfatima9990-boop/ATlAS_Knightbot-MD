@@ -1,0 +1,16 @@
+import re, glob
+files = glob.glob("*.js") + glob.glob("commands/*.js") + glob.glob("lib/*.js") + glob.glob("lib/**/*.js", recursive=True)
+for f in files:
+    t=open(f, encoding="utf-8", errors="ignore").read()
+    t=re.sub(r'channelInfo\s*=\s*\{.*?\n\}', '', t, flags=re.S)
+    t=re.sub(r'channelInfo\s*:\s*\{[^}]*\}', '', t)
+    t=re.sub(r'\.\.\.channelInfo,?', '', t)
+    t=re.sub(r'\.\.\.channelInfo', '', t)
+    t=re.sub(r'newsletterJid\s*:\s*["\'][^"\']*["\'],?', '', t)
+    t=re.sub(r'newsletterName\s*:\s*["\'][^"\']*["\'],?', '', t)
+    t=re.sub(r'forwardedNewsletterMessageInfo.*', '', t)
+    t=re.sub(r'1203631615\d+@newsletter', '', t)
+    t=re.sub(r'AtlasBot MD', 'ATLAS', t)
+    t=re.sub(r'KnightBot MD', 'ATLAS', t)
+    open(f,"w",encoding="utf-8").write(t)
+print("done2")

@@ -1,0 +1,248 @@
+
+> knightbot@1.0.0 start
+> node index.js
+
+[LOGGER] Logger started
+🔄 Connecting to WhatsApp...
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"175106504564933@lid","participants":[{"id":"10823351177343@lid","phoneNumber":"923165489345@s.whatsapp.net","admin":null}],"action":"add"}
+ 
+🌿Connected to => {
+  "id": "212702340703:23@s.whatsapp.net",
+  "name": "y.a.s.mmn",
+  "lid": "175106504564933:23@lid"
+}
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"175106504564933@lid","participants":[{"id":"158879933534436@lid","phoneNumber":"923019775832@s.whatsapp.net","admin":null}],"action":"add"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"213438466912439@lid","participants":[{"id":"213438466912439@lid","phoneNumber":"5215635558506@s.whatsapp.net","admin":null}],"action":"remove"}
+[antifake] check 923165489345 codes [ '92', '93', '91', '234', '92' ]
+[antifake] KICKING 923165489345
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[antifake] check 923019775832 codes [ '92', '93', '91', '234', '92' ]
+[antifake] KICKING 923019775832
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"175106504564933@lid","participants":[{"id":"10823351177343@lid","phoneNumber":"923165489345@s.whatsapp.net","admin":null}],"action":"remove"}
+Could not fetch profile picture, using default
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"175106504564933@lid","participants":[{"id":"158879933534436@lid","phoneNumber":"923019775832@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+Could not fetch profile picture, using default
+[MSG] From: 212702340703@s.whatsapp.net | Text: 🤖 Bot Connected Successfully!
+
+⏰ Time: 12/7/2026, 4:52:34 PM
+✅ Status: Online and Ready!
+
+✅Make sure to join below channel | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+Could not fetch profile picture, using default
+
+
+                  [ ATLAS BOT ]
+
+
+< ================================================== >
+
+• YT CHANNEL: ATLAS
+• GITHUB: atlas
+• WA NUMBER: 212753445743
+• CREDIT: ATLAS
+• 🤖 Bot Connected Successfully! ✅
+Bot Version: 3.0.8
+Connection closed due to Error: Stream Errored (conflict), reconnecting false
+⚠️ Session conflict: another device/instance connected.
+   Stop other `node .` / WhatsApp Web linked sessions, then start the bot once.
+Image generation failed, falling back to text
+Error sending goodbye message: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Error in handleGroupParticipantUpdate: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Error in handleGroupParticipantUpdate: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at Object.groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at handleJoinEvent (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/commands/welcome.js:40:38)
+    at async handleGroupParticipantUpdate (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:1258:13) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Error in handleGroupParticipantUpdate: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at Object.groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at handleJoinEvent (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/commands/welcome.js:40:38)
+    at async handleGroupParticipantUpdate (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:1258:13) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Image generation failed, falling back to text
+Error sending goodbye message: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Error in handleGroupParticipantUpdate: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Image generation failed, falling back to text
+Error sending goodbye message: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+Error in handleGroupParticipantUpdate: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at groupQuery (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:10:54)
+    at groupMetadata (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/groups.js:20:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:522:47
+    at async Promise.all (index 0) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}

@@ -1,0 +1,365 @@
+nohup: ignoring input
+[RUN] Starting bot Mon Dec  7 17:48:59 +01 2026
+[LOGGER] Logger started
+🔄 Connecting to WhatsApp...
+ 
+🌿Connected to => {
+  "id": "212630491883:7@s.whatsapp.net",
+  "name": "emina",
+  "lid": "16768458322060:7@lid"
+}
+[MSG] From: 212630491883@s.whatsapp.net | Text: 🤖 Bot Connected Successfully!
+
+⏰ Time: 12/7/2026, 5:49:23 PM
+✅ Status: Online and Ready!
+
+✅Make sure to join below channel | Type: append
+
+
+                  [ ATLAS BOT ]
+
+
+< ================================================== >
+
+• YT CHANNEL: ATLAS
+• GITHUB: atlas
+• WA NUMBER: 212753445743
+• CREDIT: ATLAS
+• 🤖 Bot Connected Successfully! ✅
+Bot Version: 3.0.8
+[MSG] From: 86793470931185@lid | Text: .menu | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .menu
+[MSG] From: 86793470931185@lid | Text: ⚠️ Direct messages are blocked!
+You cannot DM this bot. Please contact the owner in group chats only. | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: notify
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: notify
+[MSG] From: 16768458322060@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 16768458322060@lid
+[MSG] From: 16768458322060@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 16768458322060@lid
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"82653038555163@lid","phoneNumber":"923099857144@s.whatsapp.net","admin":null}],"action":"add"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[antifake] check 923099857144 codes [ '92', '93', '91', '234', '92' ]
+[antifake] KICKING 923099857144
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"82653038555163@lid","phoneNumber":"923099857144@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"102052785057852@lid","phoneNumber":"923015228375@s.whatsapp.net","admin":null}],"action":"add"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[antifake] check 923015228375 codes [ '92', '93', '91', '234', '92' ]
+[antifake] KICKING 923015228375
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"102052785057852@lid","phoneNumber":"923015228375@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"21084783014059@lid","phoneNumber":"923177587030@s.whatsapp.net","admin":null}],"action":"add"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[antifake] check 923177587030 codes [ '92', '93', '91', '234', '92' ]
+[antifake] KICKING 923177587030
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"16768458322060@lid","participants":[{"id":"21084783014059@lid","phoneNumber":"923177587030@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: 🚫 @923099857144 removed - foreign number not allowed (AntiFake) | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 16768458322060@lid | Text: .pmblocker off | Type: notify
+DEBUG-OWNER sender= 16768458322060@lid
+📝 Command used in private: .pmblocker off
+DEBUG-OWNER sender= 16768458322060@lid
+[MSG] From: 16768458322060@lid | Text: PM Blocker is now *DISABLED*. | Type: append
+Image generation failed, falling back to text
+[MSG] From: 120363412924616428@g.us | Text: Goodbye @923015228375 👋 | Type: append
+Image generation failed, falling back to text
+Image generation failed, falling back to text
+Image generation failed, falling back to text
+[MSG] From: 120363412924616428@g.us | Text: Welcome @923177587030 to De todo! 🎉 | Type: append
+[MSG] From: 120363412924616428@g.us | Text: Welcome @923015228375 to De todo! 🎉 | Type: append
+[MSG] From: 86793470931185@lid | Text: .menu | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .menu
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: .ping | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .ping
+[MSG] From: 86793470931185@lid | Text: Pong! | Type: append
+[MSG] From: 86793470931185@lid | Text: ┏━━〔 🤖 𝐊𝐧𝐢𝐠𝐡𝐭𝐁𝐨𝐭-𝐌𝐃 〕━━┓
+┃ 🚀 Ping     : 27 ms
+┃ ⏱️ Uptime   : 3m 30s
+┃ 🔖 Version  : v3.0.8
+┗━━━━━━━━━━━━━━━━━━━┛ | Type: append
+[MSG] From: 86793470931185@lid | Text: .Antion media on | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .antion media on
+[MSG] From: 86793470931185@lid | Text: media is now ON ✅ | Type: append
+[MSG] From: 86793470931185@lid | Text: .Antilink on | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .antilink on
+[MSG] From: 86793470931185@lid | Text: This command can only be used in groups. | Type: append
+[MSG] From: 86793470931185@lid | Text: .gay | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .gay
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: . play Waka waka | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play waka waka
+[song] downloading Shakira - Waka Waka (This Time for Africa) (The Official 2010 FIFA World Cup™ Song)
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+Error in song command: Error: Media upload failed on all hosts
+    at Object.upload (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages-media.js:812:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:147:28
+    at async Promise.all (index 0)
+    at async prepareWAMessageMedia (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:145:40)
+    at async generateWAMessageContent (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:489:13)
+    at async generateWAMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:622:46)
+    at async Object.sendMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:1118:33)
+    at async songCommand (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/commands/song.js:64:5)
+    at async handleMessages (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:946:17) {
+  data: null,
+  isBoom: true,
+  isServer: true,
+  output: {
+    statusCode: 500,
+    payload: {
+      statusCode: 500,
+      error: 'Internal Server Error',
+      message: 'An internal server error occurred'
+    },
+    headers: {}
+  }
+}
+[MSG] From: 86793470931185@lid | Text: Download failed. Please try again later. | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"28124200853563@lid","participants":[{"id":"28124200853563@lid","phoneNumber":"971528671657@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: .play Waka waka | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play waka waka
+[song] from CACHE - instant!
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 29339022295063@lid | Text: [media] | Type: notify
+[MSG] From: 29339022295063@lid | Text: Hi | Type: notify
+DEBUG-OWNER sender= 29339022295063@lid
+[MSG] From: 16768458322060@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 16768458322060@lid
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+Image generation failed, falling back to text
+[MSG] From: 120363412924616428@g.us | Text: Goodbye @971528671657 👋 | Type: append
+Error in song command: Error: Media upload failed on all hosts
+    at Object.upload (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages-media.js:812:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:147:28
+    at async Promise.all (index 0)
+    at async prepareWAMessageMedia (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:145:40)
+    at async generateWAMessageContent (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:489:13)
+    at async generateWAMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:622:46)
+    at async Object.sendMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:1118:33)
+    at async songCommand (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/commands/song.js:64:5)
+    at async handleMessages (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:946:17) {
+  data: null,
+  isBoom: true,
+  isServer: true,
+  output: {
+    statusCode: 500,
+    payload: {
+      statusCode: 500,
+      error: 'Internal Server Error',
+      message: 'An internal server error occurred'
+    },
+    headers: {}
+  }
+}
+[MSG] From: 86793470931185@lid | Text: Download failed. Please try again later. | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"127982173745190@lid","participants":[{"id":"127982173745190@lid","phoneNumber":"5216131214363@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"192136217669749@lid","participants":[{"id":"192136217669749@lid","phoneNumber":"923315589237@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+Could not fetch profile picture, using default
+[MSG] From: 166056840699993@lid | Text: Hi | Type: notify
+DEBUG-OWNER sender= 166056840699993@lid
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: .play tout donner | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play tout donner
+[song] downloading Naza (ft. SDM) - Tout donner (Clip Officiel)
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 166056840699993@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 166056840699993@lid
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"212382659915918@lid","participants":[{"id":"212382659915918@lid","phoneNumber":"212772076512@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 166056840699993@lid | Text: Hello 👋 I'm boy cute you | Type: notify
+DEBUG-OWNER sender= 166056840699993@lid
+[song] sent OK cache: false
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+Could not fetch profile picture, using default
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: .play chita chuta | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play chita chuta
+[song] downloading Chinta Ta Ta Chita Chita- Rowdy Rathore Official HD Full Song Video Akshay Kumar Sonakshi Sinha Mika
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 166056840699993@lid | Text: You girl | Type: notify
+DEBUG-OWNER sender= 166056840699993@lid
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[DEBUG] group-participants.update {"id":"120363412924616428@g.us","author":"151548340506631@lid","participants":[{"id":"151548340506631@lid","phoneNumber":"26774879838@s.whatsapp.net","admin":null}],"action":"remove"}
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+Could not fetch profile picture, using default
+[song] sent OK cache: false
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 166056840699993@lid | Text: Picture send | Type: notify
+DEBUG-OWNER sender= 166056840699993@lid
+[MSG] From: 187123739189288@lid | Text: [media] | Type: notify
+[MSG] From: 187123739189288@lid | Text: Hi | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 120363412924616428@g.us | Text: Que trata el grupo | Type: notify
+DEBUG-OWNER sender= 44938813284408@lid
+[MSG] From: 16768458322060@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 16768458322060@lid
+[MSG] From: 166056840699993@lid | Text: 📵 Anticall is enabled. Your call was rejected and you will be blocked. | Type: append
+[MSG] From: 187123739189288@lid | Text: Hello | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 187123739189288@lid | Text: How are you | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 86793470931185@lid | Text: .play bokoko | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play bokoko
+[song] downloading Roga Roga & Extra Musica - BOKOKO (Official Video)
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 187123739189288@lid | Text: ? | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 187123739189288@lid | Text: [media] | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 187123739189288@lid | Text: Please reply me | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 187123739189288@lid | Text: Bot go fuck away | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 187123739189288@lid | Text: Lol | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 187123739189288@lid | Text: I am a bot | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+Error in song command: Error: Media upload failed on all hosts
+    at Object.upload (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages-media.js:812:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:147:28
+    at async Promise.all (index 0)
+    at async prepareWAMessageMedia (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:145:40)
+    at async generateWAMessageContent (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:489:13)
+    at async generateWAMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/messages.js:622:46)
+    at async Object.sendMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:1118:33)
+    at async songCommand (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/commands/song.js:64:5)
+    at async handleMessages (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:946:17) {
+  data: null,
+  isBoom: true,
+  isServer: true,
+  output: {
+    statusCode: 500,
+    payload: {
+      statusCode: 500,
+      error: 'Internal Server Error',
+      message: 'An internal server error occurred'
+    },
+    headers: {}
+  }
+}
+[MSG] From: 86793470931185@lid | Text: Download failed. Please try again later. | Type: append
+[MSG] From: 187123739189288@lid | Text: Send me your picture | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 86793470931185@lid | Text: .play kalika | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play kalika
+[song] downloading DopeNation - Kakalika (Lyrics)
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 187123739189288@lid | Text: Please | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 187123739189288@lid | Text: Block✅ | Type: notify
+DEBUG-OWNER sender= 187123739189288@lid
+[song] sent OK cache: false
+[MSG] From: 86793470931185@lid | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 120363412924616428@g.us | Text: [media] | Type: append
+[MSG] From: 86793470931185@lid | Text: . play ستاك ستاك | Type: notify
+DEBUG-OWNER sender= 86793470931185@lid
+📝 Command used in private: .play ستاك ستاك
+[song] downloading Walid Rehmani - Stakatak [Official Music Video] | (وليد الرحماني - ستاكتاك (حصريآ
+[MSG] From: 86793470931185@lid | Text: _Please wait your download is in progress_ | Type: append
+Connection closed due to Error: Connection Terminated, reconnecting true
+Reconnecting...
+🔄 Connecting to WhatsApp...
+Error in song command: Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:186:13
+    at new Promise (<anonymous>)
+    at promiseTimeout (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:114:16)
+    at query (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:184:30)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:239:38
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:263:15
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+❌ Error in message handler: Connection Closed
+Error in handleMessages: ReferenceError: chatId is not defined
+    at handleMessages (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/main.js:1216:9)
+    at async EventEmitter.<anonymous> (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/index.js:174:17)
+Error: Connection Closed
+    at sendRawMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:78:19)
+    at sendNode (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/socket.js:97:16)
+    at file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:851:19
+    at async relayMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:484:9)
+    at async Object.sendMessage (file:///data/data/com.termux/files/home/atlas-restored/Knightbot-MD/node_modules/@whiskeysockets/baileys/lib/Socket/messages-send.js:1178:17)
+    at async EventEmitter.<anonymous> (/data/data/com.termux/files/home/atlas-restored/Knightbot-MD/index.js:179:21) {
+  data: null,
+  isBoom: true,
+  isServer: false,
+  output: {
+    statusCode: 428,
+    payload: {
+      statusCode: 428,
+      error: 'Precondition Required',
+      message: 'Connection Closed'
+    },
+    headers: {}
+  }
+}
+ 
+🌿Connected to => {
+  "id": "212630491883:7@s.whatsapp.net",
+  "name": "emina",
+  "lid": "16768458322060:7@lid"
+}
+[MSG] From: 212630491883@s.whatsapp.net | Text: 🤖 Bot Connected Successfully!
+
+⏰ Time: 12/7/2026, 6:18:30 PM
+✅ Status: Online and Ready!
+
+✅Make sure to join below channel | Type: append
+
+
+                  [ ATLAS BOT ]
+
+
+< ================================================== >
+
+• YT CHANNEL: ATLAS
+• GITHUB: atlas
+• WA NUMBER: 212753445743
+• CREDIT: ATLAS
+• 🤖 Bot Connected Successfully! ✅
+Bot Version: 3.0.8
