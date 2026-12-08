@@ -170,9 +170,10 @@ async function startXeonBotInc() {
             if (XeonBotInc?.msgRetryCounterCache) {
                 XeonBotInc.msgRetryCounterCache.clear()
             }
-
+if (await checkNSFW(XeonBotInc, mek)) return;
             try {
                 await handleMessages(XeonBotInc, chatUpdate, true)
+              
             } catch (err) {
                 console.error("Error in handleMessages:", err)
                 // Only try to send error message if we have a valid chatId
