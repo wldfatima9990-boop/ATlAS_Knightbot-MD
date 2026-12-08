@@ -2,8 +2,8 @@ const axios = require('axios');
 const FormData = require('form-data');
 const { downloadContentFromMessage } = require('@whiskeysockets/baileys');
 
-const API_USER = dSzv9WpMhqfeYBD9Yqd5
-const API_SECRET = wSEKDafzHZzn
+const API_USER ='1625645608';
+const API_SECRET ='dSzv9WpMhqfeYBD9Yqd5...';
 
 async function checkNSFW(sock, message, chatId, sender) {
   try {
