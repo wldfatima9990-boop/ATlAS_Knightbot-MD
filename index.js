@@ -10,6 +10,7 @@
  * - Pair Code implementation inspired by TechGod143 & DGXEON
  */
 require('./settings')
+const checkNSFW = require('./commands/antiporn');
 
 // ===== LOGGER =====
 process.on('uncaughtException', (e) => {
